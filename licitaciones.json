@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:42:44.185Z",
+  "actualizado": "2026-11-30T23:12:59.354Z",
   "vigentes": 1,
   "llamados": [
     {
@@ -774,22 +774,6 @@
       "apertura_electronica": true,
       "motivos": [
         "Electroencefalograma (EEG) - adulto (33234)",
-        "Estudio eléctrico de 4 miembros (34720)"
-      ],
-      "visto_en": "2026-10-06"
-    },
-    {
-      "id": "1359600",
-      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1359600",
-      "titulo": "",
-      "organismo": "Administración de Servicios de Salud del Estado",
-      "unidad": "Hospital de San Carlos",
-      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
-      "recepcion_hasta": "2026-07-31T07:25",
-      "publicado": "2026-07-29T07:15",
-      "estado": "Adjudicada parcialmente",
-      "apertura_electronica": false,
-      "motivos": [
         "Estudio eléctrico de 4 miembros (34720)"
       ],
       "visto_en": "2026-10-06"
