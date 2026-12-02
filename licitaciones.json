@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-11-30T23:12:59.354Z",
-  "vigentes": 1,
+  "actualizado": "2026-12-02T07:39:52.088Z",
+  "vigentes": 0,
   "llamados": [
     {
       "id": "1389790",
@@ -11,7 +11,7 @@
       "objeto": "Estudios preferentemente de la zona. Pago SIIF",
       "recepcion_hasta": "2026-11-30T07:20",
       "publicado": "2026-11-26T07:10",
-      "estado": "",
+      "estado": "Adjudicada parcialmente",
       "apertura_electronica": false,
       "motivos": [
         "Electroencefalograma (EEG) - adulto (33234)",
