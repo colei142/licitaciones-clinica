@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T07:39:52.088Z",
+  "actualizado": "2026-12-03T12:23:13.723Z",
   "vigentes": 0,
   "llamados": [
     {
@@ -758,23 +758,6 @@
       "apertura_electronica": false,
       "motivos": [
         "Electroencefalograma (EEG) - niño (24457)"
-      ],
-      "visto_en": "2026-10-06"
-    },
-    {
-      "id": "1360036",
-      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1360036",
-      "titulo": "",
-      "organismo": "Banco de Previsión Social",
-      "unidad": "Banco de Previsión Social",
-      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
-      "recepcion_hasta": "2026-08-04T15:30",
-      "publicado": "2026-07-30T09:45",
-      "estado": "Declarada desierta",
-      "apertura_electronica": true,
-      "motivos": [
-        "Electroencefalograma (EEG) - adulto (33234)",
-        "Estudio eléctrico de 4 miembros (34720)"
       ],
       "visto_en": "2026-10-06"
     }
