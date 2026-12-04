@@ -1,7 +1,23 @@
 {
-  "actualizado": "2026-12-03T12:23:13.723Z",
-  "vigentes": 0,
+  "actualizado": "2026-12-04T08:18:18.021Z",
+  "vigentes": 1,
   "llamados": [
+    {
+      "id": "1391815",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1391815",
+      "titulo": "",
+      "organismo": "Banco de Previsión Social",
+      "unidad": "Banco de Previsión Social",
+      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
+      "recepcion_hasta": "2026-12-08T15:30",
+      "publicado": "2026-12-03T09:50",
+      "estado": "",
+      "apertura_electronica": true,
+      "motivos": [
+        "Electrorretinograma - bilateral (77902)"
+      ],
+      "visto_en": "2026-12-04"
+    },
     {
       "id": "1389790",
       "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1389790",
