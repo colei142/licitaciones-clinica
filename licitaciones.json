@@ -1,7 +1,41 @@
 {
-  "actualizado": "2026-12-05T21:03:30.568Z",
-  "vigentes": 2,
+  "actualizado": "2026-12-07T23:41:43.828Z",
+  "vigentes": 4,
   "llamados": [
+    {
+      "id": "1392977",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1392977",
+      "titulo": "",
+      "organismo": "Banco de Previsión Social",
+      "unidad": "Banco de Previsión Social",
+      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
+      "recepcion_hasta": "2026-12-10T15:30",
+      "publicado": "2026-12-07T15:30",
+      "estado": "",
+      "apertura_electronica": true,
+      "motivos": [
+        "Potencial evocado auditivo (24558)"
+      ],
+      "visto_en": "2026-12-07"
+    },
+    {
+      "id": "1392610",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1392610",
+      "titulo": "",
+      "organismo": "Administración de Servicios de Salud del Estado",
+      "unidad": "Hospital de San Carlos",
+      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
+      "recepcion_hasta": "2026-12-09T07:20",
+      "publicado": "2026-12-07T07:10",
+      "estado": "",
+      "apertura_electronica": false,
+      "motivos": [
+        "Electroencefalograma (EEG) - niño (24457)",
+        "Polisomnografía - adulto (24557)",
+        "Polisomnografía para titulación de CPAP o BiPAP (65514)"
+      ],
+      "visto_en": "2026-12-07"
+    },
     {
       "id": "1392451",
       "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1392451",
