@@ -1,7 +1,55 @@
 {
-  "actualizado": "2026-12-08T21:51:09.615Z",
-  "vigentes": 4,
+  "actualizado": "2026-12-10T00:41:52.661Z",
+  "vigentes": 6,
   "llamados": [
+    {
+      "id": "1393666",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393666",
+      "titulo": "",
+      "organismo": "Banco de Previsión Social",
+      "unidad": "Banco de Previsión Social",
+      "objeto": "Contratación de servicio de Estudios Oftalmológicos para beneficiarios de Gerencia de Salud.",
+      "recepcion_hasta": "2026-12-17T14:00",
+      "publicado": "2026-12-09T12:25",
+      "estado": "",
+      "apertura_electronica": true,
+      "motivos": [
+        "Electrorretinograma - bilateral (77902)"
+      ],
+      "visto_en": "2026-12-09"
+    },
+    {
+      "id": "1393513",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393513",
+      "titulo": "",
+      "organismo": "Administración de Servicios de Salud del Estado",
+      "unidad": "Hospital de San Carlos",
+      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
+      "recepcion_hasta": "2026-12-11T07:45",
+      "publicado": "2026-12-09T07:15",
+      "estado": "",
+      "apertura_electronica": false,
+      "motivos": [
+        "Estudio eléctrico de miembros superiores (34719)"
+      ],
+      "visto_en": "2026-12-09"
+    },
+    {
+      "id": "1393510",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393510",
+      "titulo": "",
+      "organismo": "Administración de Servicios de Salud del Estado",
+      "unidad": "Hospital de San Carlos",
+      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
+      "recepcion_hasta": "2026-12-11T07:20",
+      "publicado": "2026-12-09T07:10",
+      "estado": "",
+      "apertura_electronica": false,
+      "motivos": [
+        "EEG prolongado - niño (79421)"
+      ],
+      "visto_en": "2026-12-09"
+    },
     {
       "id": "1392977",
       "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1392977",
@@ -776,38 +824,6 @@
       "apertura_electronica": true,
       "motivos": [
         "Potencial evocado auditivo del tallo cerebral - pediátrico (79960)"
-      ],
-      "visto_en": "2026-10-06"
-    },
-    {
-      "id": "1362076",
-      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1362076",
-      "titulo": "",
-      "organismo": "Administración de Servicios de Salud del Estado",
-      "unidad": "Hospital de San Carlos",
-      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
-      "recepcion_hasta": "2026-08-11T07:50",
-      "publicado": "2026-08-07T07:40",
-      "estado": "Adjudicada totalmente",
-      "apertura_electronica": false,
-      "motivos": [
-        "EEG prolongado - niño (79421)"
-      ],
-      "visto_en": "2026-10-06"
-    },
-    {
-      "id": "1361744",
-      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1361744",
-      "titulo": "",
-      "organismo": "Administración de Servicios de Salud del Estado",
-      "unidad": "Hospital de San Carlos",
-      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
-      "recepcion_hasta": "2026-08-10T08:28",
-      "publicado": "2026-08-06T08:25",
-      "estado": "Adjudicada parcialmente",
-      "apertura_electronica": false,
-      "motivos": [
-        "EEG prolongado - niño (79421)"
       ],
       "visto_en": "2026-10-06"
     }
