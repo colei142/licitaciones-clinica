@@ -1,7 +1,55 @@
 {
-  "actualizado": "2026-12-10T00:41:52.661Z",
+  "actualizado": "2026-12-11T03:07:50.223Z",
   "vigentes": 6,
   "llamados": [
+    {
+      "id": "1394324",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1394324",
+      "titulo": "",
+      "organismo": "Banco de Previsión Social",
+      "unidad": "Banco de Previsión Social",
+      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
+      "recepcion_hasta": "2026-12-15T15:30",
+      "publicado": "2026-12-10T15:20",
+      "estado": "",
+      "apertura_electronica": true,
+      "motivos": [
+        "Polisomnografía - niño (35140)"
+      ],
+      "visto_en": "2026-12-11"
+    },
+    {
+      "id": "1394159",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1394159",
+      "titulo": "",
+      "organismo": "Banco de Previsión Social",
+      "unidad": "Banco de Previsión Social",
+      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
+      "recepcion_hasta": "2026-12-15T15:30",
+      "publicado": "2026-12-10T11:25",
+      "estado": "",
+      "apertura_electronica": true,
+      "motivos": [
+        "Potencial evocado auditivo del tallo cerebral - pediátrico (79960)"
+      ],
+      "visto_en": "2026-12-11"
+    },
+    {
+      "id": "1394152",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1394152",
+      "titulo": "",
+      "organismo": "Banco de Previsión Social",
+      "unidad": "Banco de Previsión Social",
+      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS.",
+      "recepcion_hasta": "2026-12-15T15:30",
+      "publicado": "2026-12-10T11:15",
+      "estado": "",
+      "apertura_electronica": true,
+      "motivos": [
+        "Potencial evocado auditivo (24558)"
+      ],
+      "visto_en": "2026-12-11"
+    },
     {
       "id": "1393666",
       "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1393666",
@@ -75,7 +123,7 @@
       "objeto": "Estudios preferentemente de la zona. Pago SIIF",
       "recepcion_hasta": "2026-12-09T07:20",
       "publicado": "2026-12-07T07:10",
-      "estado": "",
+      "estado": "Adjudicada parcialmente",
       "apertura_electronica": false,
       "motivos": [
         "Electroencefalograma (EEG) - niño (24457)",
