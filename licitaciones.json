@@ -1,7 +1,40 @@
 {
-  "actualizado": "2026-12-15T07:27:02.940Z",
-  "vigentes": 4,
+  "actualizado": "2026-12-16T04:43:45.523Z",
+  "vigentes": 6,
   "llamados": [
+    {
+      "id": "1395257",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1395257",
+      "titulo": "",
+      "organismo": "Administración de Servicios de Salud del Estado",
+      "unidad": "Hospital de San Carlos",
+      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
+      "recepcion_hasta": "2026-12-17T10:50",
+      "publicado": "2026-12-15T10:55",
+      "estado": "",
+      "apertura_electronica": false,
+      "motivos": [
+        "Estudio eléctrico de 4 miembros (34720)",
+        "Estudio eléctrico de 1 miembro superior (78417)"
+      ],
+      "visto_en": "2026-12-16"
+    },
+    {
+      "id": "1395253",
+      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1395253",
+      "titulo": "",
+      "organismo": "Administración de Servicios de Salud del Estado",
+      "unidad": "Hospital de San Carlos",
+      "objeto": "Estudios preferentemente de la zona. Pago SIIF",
+      "recepcion_hasta": "2026-12-17T10:50",
+      "publicado": "2026-12-15T10:55",
+      "estado": "",
+      "apertura_electronica": false,
+      "motivos": [
+        "Estudio neuropsicológico (36678)"
+      ],
+      "visto_en": "2026-12-16"
+    },
     {
       "id": "1394324",
       "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1394324",
@@ -9,7 +42,7 @@
       "organismo": "Banco de Previsión Social",
       "unidad": "Banco de Previsión Social",
       "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
-      "recepcion_hasta": "2026-12-15T15:30",
+      "recepcion_hasta": "2026-12-16T15:30",
       "publicado": "2026-12-10T15:20",
       "estado": "",
       "apertura_electronica": true,
@@ -25,7 +58,7 @@
       "organismo": "Banco de Previsión Social",
       "unidad": "Banco de Previsión Social",
       "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
-      "recepcion_hasta": "2026-12-15T15:30",
+      "recepcion_hasta": "2026-12-16T15:30",
       "publicado": "2026-12-10T11:25",
       "estado": "",
       "apertura_electronica": true,
@@ -41,7 +74,7 @@
       "organismo": "Banco de Previsión Social",
       "unidad": "Banco de Previsión Social",
       "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS.",
-      "recepcion_hasta": "2026-12-15T15:30",
+      "recepcion_hasta": "2026-12-16T15:30",
       "publicado": "2026-12-10T11:15",
       "estado": "",
       "apertura_electronica": true,
@@ -75,7 +108,7 @@
       "objeto": "Estudios preferentemente de la zona. Pago SIIF",
       "recepcion_hasta": "2026-12-11T07:45",
       "publicado": "2026-12-09T07:15",
-      "estado": "",
+      "estado": "Adjudicada totalmente",
       "apertura_electronica": false,
       "motivos": [
         "Estudio eléctrico de miembros superiores (34719)"
@@ -91,7 +124,7 @@
       "objeto": "Estudios preferentemente de la zona. Pago SIIF",
       "recepcion_hasta": "2026-12-11T07:20",
       "publicado": "2026-12-09T07:10",
-      "estado": "",
+      "estado": "Adjudicada parcialmente",
       "apertura_electronica": false,
       "motivos": [
         "EEG prolongado - niño (79421)"
