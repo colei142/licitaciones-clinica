@@ -1,6 +1,6 @@
 {
-  "actualizado": "2026-12-18T00:26:48.072Z",
-  "vigentes": 7,
+  "actualizado": "2026-12-18T16:09:05.743Z",
+  "vigentes": 1,
   "llamados": [
     {
       "id": "1396202",
@@ -45,7 +45,7 @@
       "objeto": "Estudios preferentemente de la zona. Pago SIIF",
       "recepcion_hasta": "2026-12-17T10:50",
       "publicado": "2026-12-15T10:55",
-      "estado": "",
+      "estado": "Adjudicada parcialmente",
       "apertura_electronica": false,
       "motivos": [
         "Estudio neuropsicológico (36678)"
