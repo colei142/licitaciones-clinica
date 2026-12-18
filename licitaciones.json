@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T16:09:05.743Z",
+  "actualizado": "2026-12-18T21:00:03.980Z",
   "vigentes": 1,
   "llamados": [
     {
@@ -288,7 +288,7 @@
       "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
       "recepcion_hasta": "2026-11-12T15:30",
       "publicado": "2026-11-06T09:25",
-      "estado": "",
+      "estado": "Adjudicada totalmente",
       "apertura_electronica": true,
       "motivos": [
         "Potencial evocado auditivo (24558)"
