@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T21:00:03.980Z",
+  "actualizado": "2026-12-19T00:15:17.505Z",
   "vigentes": 1,
   "llamados": [
     {
@@ -890,38 +890,6 @@
       "apertura_electronica": true,
       "motivos": [
         "Estudio neuropsicológico (36678)"
-      ],
-      "visto_en": "2026-10-06"
-    },
-    {
-      "id": "1364567",
-      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1364567",
-      "titulo": "",
-      "organismo": "Banco de Previsión Social",
-      "unidad": "Banco de Previsión Social",
-      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
-      "recepcion_hasta": "2026-08-20T16:30",
-      "publicado": "2026-08-17T16:25",
-      "estado": "Declarada desierta",
-      "apertura_electronica": true,
-      "motivos": [
-        "Electroencefalograma (EEG) - adulto (33234)"
-      ],
-      "visto_en": "2026-10-06"
-    },
-    {
-      "id": "1364557",
-      "url": "https://www.comprasestatales.gub.uy/consultas/detalle/mostrar-llamado/1/id/1364557",
-      "titulo": "",
-      "organismo": "Banco de Previsión Social",
-      "unidad": "Banco de Previsión Social",
-      "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
-      "recepcion_hasta": "2026-08-20T16:00",
-      "publicado": "2026-08-17T16:00",
-      "estado": "Declarada desierta",
-      "apertura_electronica": true,
-      "motivos": [
-        "Potencial evocado auditivo del tallo cerebral - pediátrico (79960)"
       ],
       "visto_en": "2026-10-06"
     }
