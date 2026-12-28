@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-26T17:56:32.229Z",
+  "actualizado": "2026-12-28T20:42:04.953Z",
   "vigentes": 1,
   "llamados": [
     {
@@ -45,7 +45,7 @@
       "objeto": "Estudios preferentemente de la zona. Pago SIIF",
       "recepcion_hasta": "2026-12-23T08:50",
       "publicado": "2026-12-21T08:40",
-      "estado": "",
+      "estado": "Adjudicada parcialmente",
       "apertura_electronica": false,
       "motivos": [
         "Electroencefalograma (EEG) - adulto (33234)"
@@ -111,7 +111,7 @@
       "objeto": "ADQUISICIÓN DE ESTUDIOS Y/O PROCEDIMIENTOS MÉDICOS",
       "recepcion_hasta": "2026-12-17T15:30",
       "publicado": "2026-12-10T15:20",
-      "estado": "",
+      "estado": "Declarada desierta",
       "apertura_electronica": true,
       "motivos": [
         "Polisomnografía - niño (35140)"
